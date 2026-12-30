@@ -1,0 +1,12 @@
+*.exe
+*.u
+*.bak
+*.log
+*.in
+*.out
+*.dat
+testlogs
+ioilogs
+ioisols
+*.jar
+*.class
